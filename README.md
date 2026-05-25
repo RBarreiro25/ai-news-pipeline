@@ -1,6 +1,6 @@
 # Enterprise AI News Pipeline
 
-Production-minded AI news pipeline for an AdaQuest AI Architect demo.
+Production-minded AI news pipeline (MVP scope).
 
 The system ingests RSS news, filters and deduplicates before LLM usage, enriches analysis with company context, routes generated insights through human review, and publishes approved items through a mocked Teams publisher. The architecture is deterministic, observable, and built around ports so OpenAI, Supabase pgvector, RSS, and Teams can be swapped later.
 
